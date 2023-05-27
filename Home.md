@@ -82,33 +82,78 @@ They are 15 different classes that you could get for your troops. The classes be
 
 Each class can do different things. All having different stat points, abilities, and attack ranges.
 
-# Chemist - Chemist do not attack. Every 2 seconds, the chemist will heal a nearby ally. Chemists cannot be healed. They run on low health. Chemists are support units.
+### Chemist
+![Chemist](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/8e844ac9-a0b5-4776-ac44-a52b122dc6b0)
 
-# Squire - Squires attack every second. They can be healed. They do not run on low health.
+Chemist do not attack. Every 2 seconds, the chemist will heal a nearby ally. Chemists cannot be healed. They run on low health. Chemists are support units.
 
-# Marksman - Marksmen attack every second from a 4 SQ M range. They can be healed. They do not run on low health.
+### Squire
+![Squire](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/9527436b-6d21-4649-91d2-a9a17e34210d)
 
-# Priest - Priests do not attack. Every 10 seconds, priests are able to revive a dead, non-support ally unit. Priests can not be healed. They run on low health. Priests are support units.
+Squires attack every second. They can be healed. They do not run on low health.
 
-# Knight - Knights attack every second, from a 1 SQM range. They can be healed. They do not run on low health.
+### Marksman
+![Marksman](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/83386180-f8cb-4226-acf6-f118623b18fd)
 
-# Mage - Mages throw a fireball every 1 second in an area of 2 SQM. They attack from 3 SQM away. They can be healed. They do not run on low health.
+Marksmen attack every second from a 4 SQ M range. They can be healed. They do not run on low health.
 
-# Druid - Druids do not attack. Every 11 seconds, the the druid will summon a wold in combat. Druids cannot be healed. They do not run on low health. 
+### Priest
+![Priest](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/2517251f-003b-422e-a286-a03d44d4e895)
 
-# Executioner - Executioners attack every 2 seconds, from a 1 SQM range, with an area of 1 SQM. They can be healed. They do not run on low health.
+Priests do not attack. Every 10 seconds, priests are able to revive a dead, non-support ally unit. Priests can not be healed. They run on low health. Priests are support units.
 
-# Warlock - Warlocks attack every 2 seconds. They can fly over terrain. So they are not affected by it. They can be healed. They do not run on low health.
+### Knight
+![Knight](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/f76385a5-d4f1-463d-8b71-622c9c011fe8)
 
-# Assassin - Assassins attack every second, from a 1 SQM range. They can be healed. They do not run on low health.
+Knights attack every second, from a 1 SQM range. They can be healed. They do not run on low health.
 
-# Elementalist - Elementalists attack every 2 seconds. Nearby terrain will change its attacks. Lava: The attack will power himself up. Water: The attack will heal himself. Stone: The attack will slow down enemies. They can be healed. They do not run on low health.
+### Mage
+![Mage](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/231baab4-34fc-4ded-9a79-f076082e08d5)
 
-# Bard - Bards do not attack. Every 2 seconds, bards will power up and ally unit. Bards cannot be healed. They run on low health. Bards are support units.
+Mages throw a fireball every 1 second in an area of 2 SQM. They attack from 3 SQM away. They can be healed. They do not run on low health.
 
-# Paladin - Paladins attack every 2 seconds, from a 1 SQM range with an area of effect of 2 SQM. They can be healed. They do not run on low health.
+### Druid
+![Druid](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/dd4778a6-5f6e-443b-ada0-b0b8fba5c90b)
 
-# Necromancer - Necromancers do not attack. They can summon skeletons every 9 seconds from dead non-support ally bodies. Necromancers cannot be healed. They do not run on low health.
+Druids do not attack. Every 11 seconds, the the druid will summon a wold in combat. Druids cannot be healed. They do not run on low health. 
 
-# Timebender - Timebenders do not attack. Every 4 seconds, timebenders will speed up and slow down allies and enemies on a 4 SQM range around itself. They can be healed. They run on low health.
+### Executioner
+![Executioner](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/316f0526-0861-4f16-8985-55c12b6b0727)
+
+Executioners attack every 2 seconds, from a 1 SQM range, with an area of 1 SQM. They can be healed. They do not run on low health.
+
+### Warlock
+![Warlock](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/223488b7-c8ab-4677-96ff-820d5a1dd498)
+
+Warlocks attack every 2 seconds. They can fly over terrain. So they are not affected by it. They can be healed. They do not run on low health.
+
+### Assassin
+![Assassin](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/563dd28d-5205-4ff3-8ee4-72712eaddcbe)
+
+Assassins attack every second, from a 1 SQM range. They can be healed. They do not run on low health.
+
+### Elementalist
+![Elementalist](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/0c8a7bc4-7cbf-4196-be91-8bc2bf13680a)
+
+Elementalists attack every 2 seconds. Nearby terrain will change its attacks. Lava: The attack will power himself up. Water: The attack will heal himself. Stone: The attack will slow down enemies. They can be healed. They do not run on low health.
+
+### Bard
+![Bard](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/ae91aecb-50bd-4c85-8569-8e70eedb20e8)
+
+Bards do not attack. Every 2 seconds, bards will power up and ally unit. Bards cannot be healed. They run on low health. Bards are support units.
+
+### Paladin
+![Paladin](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/d665f551-4909-4d6b-9c98-fc7f2039a6e3)
+
+Paladins attack every 2 seconds, from a 1 SQM range with an area of effect of 2 SQM. They can be healed. They do not run on low health.
+
+### Necromancer
+![Necromancer](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/e34b666a-280a-4385-944d-d62816cb31c5)
+
+Necromancers do not attack. They can summon skeletons every 9 seconds from dead non-support ally bodies. Necromancers cannot be healed. They do not run on low health.
+
+### Timebender
+![Timebender](https://github.com/MarmaJFoundation/chainteamtactics-wiki/assets/100770363/c54ab741-f450-4729-a9cc-638c2a147ad8)
+
+Timebenders do not attack. Every 4 seconds, timebenders will speed up and slow down allies and enemies on a 4 SQM range around itself. They can be healed. They run on low health.
 
